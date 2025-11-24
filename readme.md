@@ -1,10 +1,10 @@
 # 📌 Sistema de Eventos
 
-### Disciplina: **Introdução à Computação**
+### Disciplina: **Programação de Soluções Computacionais**
 
 ### Aluno: **Flávio Mesquita Marinho**
 
-### RA: **1238765239**
+### RA: **1362523232**
 
 ---
 
